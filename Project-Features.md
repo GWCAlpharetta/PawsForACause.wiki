@@ -7,6 +7,7 @@ What
 
 Pages
 * Home
+* Center Manager
 * About
 
 Roles
