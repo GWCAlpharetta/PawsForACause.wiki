@@ -1,10 +1,10 @@
 Welcome to the PawsForACause wiki!
 
 Pages
-Home
-About
+* Home
+* About
 
 Roles
-Donors
-Volunteers
-Center Manager
+* Donors
+* Volunteers
+* Center Manager
