@@ -9,6 +9,6 @@ Stats
 Mission Statement
 
 Logo
- - Ms. Sabahat will design an **awesome** Logo
+ - Ms. Sabahat will design an awesome Logo!
 
 
