@@ -6,7 +6,7 @@ What
 * Donation
 
 Pages
-* Home
+* **Home**
 * Education
 * Shelters
 * Center Manager
