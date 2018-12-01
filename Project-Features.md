@@ -7,6 +7,8 @@ What
 
 Pages
 * Home
+* Education
+* Shelters
 * Center Manager
 * About
 
